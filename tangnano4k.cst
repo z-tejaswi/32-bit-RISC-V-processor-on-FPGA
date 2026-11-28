@@ -1,0 +1,13 @@
+// Tang Nano 4K (GW1NSR-LV4CQN48PC6/I5)
+IO_LOC "clk27"   45;
+IO_LOC "reset_n" 15;
+IO_PORT "reset_n" PULL_MODE=UP;
+
+// LED output. Pin 35 is a header GPIO (LVCMOS25): wire an LED + resistor to it.
+// For the on-board LED, replace 35 with its pin from the Tang Nano 4K pinout/schematic.
+IO_LOC "led" 10;
+IO_PORT "led" IO_TYPE=LVCMOS33;
+
+// UART
+IO_LOC "uart_tx" 19;
+IO_LOC "uart_rx" 20;
