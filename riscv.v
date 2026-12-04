@@ -1,11 +1,7 @@
-// RISC-V FPGA Processor
-//  Author: Michael Kohn
-//   Email: mike@mikekohn.net
-//     Web: https://www.mikekohn.net/
-//   Board: iceFUN iCE40 HX8K
+
 // License: MIT
-//
-// Copyright 2023-2026 by Michael Kohn
+//Board:TangNano4k
+// Copyright 2023-2026 by Tejaswi Sahu
 
 `define TANG_NANO
 
